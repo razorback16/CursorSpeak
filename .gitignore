@@ -1,0 +1,14 @@
+# Exclude the three repo directories
+mlx-repo/
+parakeet-mlx/
+swift-parakeet-mlx/
+
+# MacOS
+.DS_Store
+
+# Claude configuration
+.claude/
+
+# Other documentation (keeping fluid-audio-docs.md and prompt.md)
+swift-parakeet-update-plan.md
+fluid-audio-docs.md
